@@ -3,7 +3,7 @@
 Painel de lotes de sementes de capim da Agroquima. O portal `auditoria` copia o `index.html` deste repositório a cada 15 minutos.
 
 ## Uso
-- Entrar com e-mail e senha cadastrados.
+- Sem senha: somente visualização. Para alterar, "Entrar para editar" com e-mail e senha.
 - Uma aba por cultivar, com as mesmas colunas da planilha.
 - A gravação é automática, meio segundo depois de parar de digitar.
 - Sem internet, as alterações ficam no navegador e são enviadas quando a conexão voltar (a página precisa já estar aberta).
