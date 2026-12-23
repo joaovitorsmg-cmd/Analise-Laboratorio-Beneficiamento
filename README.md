@@ -8,6 +8,7 @@ Painel de lotes de sementes de capim da Agroquima. O portal `auditoria` copia o 
 - A gravação é automática, meio segundo depois de parar de digitar.
 - Sem internet, as alterações ficam no navegador e são enviadas quando a conexão voltar (a página precisa já estar aberta).
 - "Exportar posição" gera um CSV; "Fechar posição" guarda uma foto dos lotes.
+- Excluir um lote pede o motivo e fica registrado; só o administrador restaura.
 
 ## Arquivos
 - `index.html`: o painel completo.
